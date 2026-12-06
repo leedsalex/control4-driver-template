@@ -1,0 +1,21 @@
+template/test/test_c4_shim.lua
+  s_6fc0f51459118f::t_1d69c0fdc8f153 1883,1888-1890,1892-1897,1902,1905-1972
+template/test/c4_shim.lua
+  s_6fc0f51459118f::t_8f56024d3f476f 191-207,209-216,223,364-365,370-397
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "73096abea7113148d09713099689bb1e87e81ad2",
+  "prompts": {},
+  "sessions": {
+    "s_6fc0f51459118f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "828aadc5-7535-441b-b83b-9b070a9394d9",
+        "model": "default"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
