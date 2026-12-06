@@ -1,0 +1,19 @@
+template/test/c4_shim.lua
+  s_6fc0f51459118f::t_3df9b781da53e4 191-193,197-198,200-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "24a425b68a651bca8a7bffbe375629cb8f11869c",
+  "prompts": {},
+  "sessions": {
+    "s_6fc0f51459118f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "828aadc5-7535-441b-b83b-9b070a9394d9",
+        "model": "unknown"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
