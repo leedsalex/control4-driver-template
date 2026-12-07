@@ -1,0 +1,24 @@
+template/test/c4_shim.lua
+  s_6fc0f51459118f::t_3df9b781da53e4 191-192,195-196,198-200
+  s_6fc0f51459118f::t_aa4f48fde8753c 190,193,201-202,208-210,345-347,350-353,382-394
+  s_6fc0f51459118f::t_8f56024d3f476f 194,197,207,348-349,354-381
+template/test/test_c4_shim.lua
+  s_6fc0f51459118f::t_1d69c0fdc8f153 1883,1888-1889,1891-1896,1901,1904-1942
+  s_6fc0f51459118f::t_6fc4f5828493f7 1882,1884-1887,1890,1897-1900,1902-1903,1943
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7c1110b2ed9db571ed4373f4134552b75e24e6e1",
+  "prompts": {},
+  "sessions": {
+    "s_6fc0f51459118f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "828aadc5-7535-441b-b83b-9b070a9394d9",
+        "model": "unknown"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
