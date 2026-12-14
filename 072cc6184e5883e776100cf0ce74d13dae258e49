@@ -1,0 +1,21 @@
+template/src/lib/logging.lua
+  s_87f5ba7af8fa2c::t_cea4acd9129311 364
+template/test/test_logging_levels.lua
+  s_87f5ba7af8fa2c::t_ba1472e1849a7e 186-199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "072cc6184e5883e776100cf0ce74d13dae258e49",
+  "prompts": {},
+  "sessions": {
+    "s_87f5ba7af8fa2c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8d448990-fa10-4813-955a-cb024621b570",
+        "model": "unknown"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
