@@ -1,0 +1,21 @@
+template/vendor/drivers-common-public/module/websocket.lua
+  s_0c66e77821415f::t_2cb51b684383a6 9,22-25,27,41-42,81,84,89-90,120-140,180,191,194,200,266-268,417-420,435-437,478,481
+template/test/test_websocket.lua
+  s_0c66e77821415f::t_11a2226d53bd5f 5-7,50,252-341
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ccb4ecddd490149137362bbbc9f1dbdb5438ced1",
+  "prompts": {},
+  "sessions": {
+    "s_0c66e77821415f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "c19d4e44-b71b-4a64-b522-ffbfcdb878c5",
+        "model": "grok-4.7"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
