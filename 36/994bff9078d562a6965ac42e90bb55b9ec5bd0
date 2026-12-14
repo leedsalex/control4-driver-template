@@ -1,0 +1,21 @@
+template/src/lib/utils.lua
+  s_87f5ba7af8fa2c::t_4f62e3b8a71161 1053-1073
+template/test/test_table_merge.lua
+  s_87f5ba7af8fa2c::t_925d9e8422bf09 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "36994bff9078d562a6965ac42e90bb55b9ec5bd0",
+  "prompts": {},
+  "sessions": {
+    "s_87f5ba7af8fa2c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8d448990-fa10-4813-955a-cb024621b570",
+        "model": "unknown"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
