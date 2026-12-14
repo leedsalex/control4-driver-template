@@ -1,0 +1,49 @@
+tests/template-renders/blind.files
+  s_87f5ba7af8fa2c::t_b9f7c592f5b8e0 78
+tests/template-renders/crypto-bundles.files
+  s_87f5ba7af8fa2c::t_75dc00aedc860d 77
+tests/template-renders/dc-product.files
+  s_87f5ba7af8fa2c::t_9417ba1e4a43cd 74
+tests/template-renders/default.files
+  s_87f5ba7af8fa2c::t_7286d6d4a5817c 74
+tests/template-renders/diagnostics.files
+  s_87f5ba7af8fa2c::t_ab42e21ddfdc2d 77
+tests/template-renders/finitelabs-oss-only.files
+  s_87f5ba7af8fa2c::t_778e48219092ab 60
+tests/template-renders/light.files
+  s_87f5ba7af8fa2c::t_3cfd4a59b0864c 108
+tests/template-renders/oauth.files
+  s_87f5ba7af8fa2c::t_1e0d1b7eb65cf6 75
+tests/template-renders/oss-only.files
+  s_87f5ba7af8fa2c::t_55d5f7e821ef1f 60
+tests/template-renders/outside-drivercentral.files
+  s_87f5ba7af8fa2c::t_8231dc2f6dabcd 74
+tests/template-renders/stale-issues-no-exempt.files
+  s_87f5ba7af8fa2c::t_9b0c8e13d9ee69 75
+tests/template-renders/stale-issues.files
+  s_87f5ba7af8fa2c::t_9e158173afa087 75
+tests/template-renders/thermostat.files
+  s_87f5ba7af8fa2c::t_18b5c55c4aab87 88
+tests/template-renders/ui-expressions.files
+  s_87f5ba7af8fa2c::t_a5a0f6aee5f3da 98
+tests/template-renders/ui.files
+  s_87f5ba7af8fa2c::t_e0cb4543e5333e 92
+tests/template-renders/variant-readme.files
+  s_87f5ba7af8fa2c::t_c459275f1e1faa 74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cbd6070700d98aedf205a67a1e3676fc07ef0d9a",
+  "prompts": {},
+  "sessions": {
+    "s_87f5ba7af8fa2c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8d448990-fa10-4813-955a-cb024621b570",
+        "model": "grok-4.7"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
