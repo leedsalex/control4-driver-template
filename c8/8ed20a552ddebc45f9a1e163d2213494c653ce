@@ -1,0 +1,19 @@
+template/test/c4_shim.lua
+  s_40dfbe94717ec9::t_ec2727161a68ad 9,1810,1812,1815
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c88ed20a552ddebc45f9a1e163d2213494c653ce",
+  "prompts": {},
+  "sessions": {
+    "s_40dfbe94717ec9": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "c1ae39a7-dd13-494b-ba00-0a95a345071c",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
